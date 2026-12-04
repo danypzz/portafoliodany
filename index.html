@@ -1,390 +1,167 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- AOS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
-    <!-- Icon -->
+    <title>Daniel Pérez, desarrollador web</title>
+    <meta name="description" content="Desarrollo sitios y aplicaciones web con Angular y NestJS. Proyectos, habilidades y contacto." />
+    <link rel="canonical" href="https://danypzz.github.io/portafoliodany/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:url" content="https://danypzz.github.io/portafoliodany/" />
+    <meta property="og:title" content="Daniel Pérez, desarrollador web" />
+    <meta property="og:description" content="Desarrollo sitios y aplicaciones web con Angular y NestJS." />
+    <meta property="og:image" content="https://danypzz.github.io/portafoliodany/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="626" />
+    <meta property="og:image:alt" content="Daniel Pérez, desarrollador web con Angular y NestJS" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#000000" />
     <link rel="icon" href="assets/icono.png" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet" />
-  
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
     <link rel="stylesheet" href="style.css" />
-    <title>Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"></script>
   </head>
   <body>
     <div id="tsparticles"></div>
+
     <header id="header">
-      <div class="logo">
-        <a href="#inicio"><img src="assets/logo.png" alt="logo" /></a>
-        
-      </div>
-
-       <div data-aos="fade-down" data-aos-delay="200" class="hamburger" onclick="toggleMenu()">
-              <i class="fas fa-bars"></i>
-            </div>
-
-      <nav class="navv" id="nav-menu">
-        
-        <a href="#sobremi">Sobre Mi</a>
+      <button class="hamburger" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav id="nav-menu">
+        <a href="#sobremi">Sobre mí</a>
         <a href="#skill">Habilidades</a>
         <a href="#project">Proyectos</a>
-        
+        <a href="#contacto" class="nav-cta">Contáctame</a>
       </nav>
-
-      <div class="extra-nav">
-        <a href="#contacto"><button>Contactame!</button></a>
-      </div>
-
-
-     
-
     </header>
 
-
-    <section id="inicio" class="inicio">
-      <div class="container">
-        <div class="content">
-          <p class="titulo">Daniel Perez</p>
-
-          <h1 data-aos="zoom-in-up">
-            Diseño y Desarrollo para tu <span id="typedtitulo"></span> web
-          </h1>
-          <div class="boton-cv" data-aos="zoom-out">
-             <a href="#project"><button class="boton-brillante" >Conoce Mis Proyectos</button></a>
-          </div>
+    <main>
+      <section id="inicio">
+        <div class="say">
+          <p>Desarrollo sitios y aplicaciones web con Angular y NestJS.</p>
+          <small>Abierto a proyectos freelance y a un puesto de tiempo completo.</small>
+        </div>
+        <h1 class="big" data-aos="fade-up" data-aos-delay="150">Daniel Pérez</h1>
+        <div class="hero-foot">
           <div>
-             <a href="#sobremi" class="scroll-down">
-              <i class="fas fa-angle-double-down"></i>
-
-            </a>
+            <a href="#project" class="btn">Ver proyectos</a>
+            <a href="assets/CV-Daniel-Perez.pdf" target="_blank" download class="link">Descargar CV</a>
           </div>
-         
+          <div class="soc">
+            <a href="https://github.com/danypzz" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://api.whatsapp.com/send?phone=16614943185" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:imdany1997@gmail.com">Correo</a>
+          </div>
         </div>
-      </div>
-    </section>
-
-     <section id="sobremi">
-        <div class="contenedor">
-            <div data-aos="fade-down" data-aos-duration="1000" data-aos-delay="300" class="imagen">
-                <img src="assets/fotoyo.jpg" alt="perfil">
-            </div>
-            <div class="textodemi" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
-                <h1>Sobre Mi <span class="nombre">Daniel</span></h1>
-                <p>
-                  Soy recién egresado universitario con entusiasmo por el desarrollo web. Me gusta crear interfaces claras y funcionales usando HTML, CSS, JavaScript y Angular, siempre cuidando la experiencia del usuario. Además, cuento con experiencia en desarrollo backend con NestJS, lo que me permite participar en proyectos de forma más completa y equilibrada.
-                <div class="boton-cv">
-                  <a href="assets/CV-Daniel-Perez.pdf" target="_blank" download><button class="botonsobremi">Descargar CV</button></a>
-                </div>
-                
-             </div>
-
-                
-        </div>
-
-
       </section>
 
-   
-
-
-    
-
-    <section id="skill" class="skill">
-      <div class="container">
-        <div class="content iconos">
-          <h1 data-aos="zoom-in-down" data-aos-delay="300" class="title">
-            Habilidades
-          </h1>
-
-          <div class="skills" data-aos-delay="500">
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/html5.svg" alt="html" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/css3.svg" alt="css" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/javascript.svg" alt="javascript" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/typescript.svg" alt="typescript" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/angular.svg" alt="angular" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/bootstrap.svg" alt="bootstrap" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/ionic.svg" alt="ionic" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/tailwind.svg" alt="tailwind" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/mysql.svg" alt="mysql" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/NestJS.webp" alt="NEST" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/wordpress.svg" alt="wordpress" />
-            </div>
-            <div data-aos="zoom-in-down" class="skill-box">
-              <img src="assets/icon/github.svg" alt="github" />
-            </div>
+      <section id="sobremi">
+        <div class="contenedor">
+          <div class="imagen" data-aos="fade-right">
+            <img src="assets/fotoyo.png" alt="Daniel Pérez" />
+          </div>
+          <div class="textodemi" data-aos="fade-left" data-aos-delay="100">
+            <h2>Sobre mí</h2>
+            <p>
+              Soy desarrollador web con un año de experiencia profesional. Trabajo con Angular y TypeScript en el frontend y NestJS en el backend.
+            </p>
+            <p>
+              Me importa que un producto sea rápido, fácil de usar y que su código se pueda mantener. Me gusta participar de principio a fin, de la interfaz a la base de datos.
+            </p>
+            <a href="assets/CV-Daniel-Perez.pdf" target="_blank" download class="btn ghost">Descargar CV</a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
+      <section id="skill">
+        <h2 class="title">Habilidades</h2>
+        <div class="skills" data-aos="fade-up">
+          <div class="skill-box"><img src="assets/icon/html5.svg" alt="" /><span>HTML</span></div>
+          <div class="skill-box"><img src="assets/icon/css3.svg" alt="" /><span>CSS</span></div>
+          <div class="skill-box"><img src="assets/icon/javascript.svg" alt="" /><span>JavaScript</span></div>
+          <div class="skill-box"><img src="assets/icon/typescript.svg" alt="" /><span>TypeScript</span></div>
+          <div class="skill-box"><img src="assets/icon/angular.svg" alt="" /><span>Angular</span></div>
+          <div class="skill-box"><img src="assets/icon/bootstrap.svg" alt="" /><span>Bootstrap</span></div>
+          <div class="skill-box"><img src="assets/icon/ionic.svg" alt="" /><span>Ionic</span></div>
+          <div class="skill-box"><img src="assets/icon/tailwind.svg" alt="" /><span>Tailwind</span></div>
+          <div class="skill-box"><img src="assets/icon/mysql.svg" alt="" /><span>MySQL</span></div>
+          <div class="skill-box"><img src="assets/icon/NestJS.webp" alt="" /><span>NestJS</span></div>
+          <div class="skill-box"><img src="assets/icon/wordpress.svg" alt="" /><span>WordPress</span></div>
+          <div class="skill-box"><img src="assets/icon/github.svg" alt="" /><span>GitHub</span></div>
+        </div>
+      </section>
 
-    <section id="project" >
-  <div class="contenedorpro">
-    <h1 class="text-center mb-5 title" data-aos="fade-up">Proyectos</h1>
-    <div class=" proyectoscont row g-10">
-      <!-- Proyecto 1 -->
-      <div class="col-md-5" data-aos="fade-right">
-        <div class="card h-100 ">
-          <img src="assets/proyecto1.webp" class="card-img-top" alt="Proyecto 1" />
-          <div class="card-body">
-            <h1> <span class="nombrepr">UPSCOFFEE</span></h1>
-            <p class="card-text">UPsCoffee es una aplicación creada para modernizar el sistema de pedidos en la cafetería de la Universidad Politécnica de Sinaloa, permitiendo a estudiantes y personal realizar pedidos de forma rápida y sencilla desde sus dispositivos.</p>
+      <section id="project">
+        <h2 class="title">Proyectos</h2>
+        <article class="proj" data-aos="fade-up">
+          <a href="https://ruelasmotorsports.com" target="_blank" rel="noopener" class="shot">
+            <img src="assets/ruelas.jpg" alt="Inicio del sitio de Ruelas Motorsports" />
+          </a>
+          <div>
+            <p class="meta">Landing para un cliente, 2026</p>
+            <h3>Ruelas Motorsports</h3>
+            <p>
+              Sitio para un taller automotriz familiar: servicios, proceso de trabajo en cuatro pasos, galería de Instagram y
+              botón para agendar servicio. Pensado primero para celular.
+            </p>
             <div class="iconosproyectos">
-              <img class="tag imagen" src="assets/icon/angular.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/typescript.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/bootstrap.svg"  alt="">
+              <img src="assets/icon/angular.svg" alt="Angular" title="Angular" />
+              <img src="assets/icon/typescript.svg" alt="TypeScript" title="TypeScript" />
             </div>
-             <div class="visitarproyecto">
-                 <a href="https://jonicoa.github.io/UpsCoffee/" class="botonproyecto" target="_blank">Visitar Proyecto</a>
-            </div>
+            <a href="https://ruelasmotorsports.com" target="_blank" rel="noopener" class="link">Ver sitio</a>
           </div>
-        </div>
-      </div>
-      <!-- Proyecto 2 -->
-      <div class="col-md-5" data-aos="fade-left">
-        <div class="card h-100 ">
-          <img src="assets/proyecto2.webp" class="card-img-top" alt="Proyecto 2" />
-          <div class="card-body">
-            <h1> <span class="nombrepr">Mensajeria</span></h1>
-            <h5>Usuario: Daniel</h5>
-            <p class="card-text">Aplicación de mensajería desarrollada en Ionic que permite a los usuarios comunicarse en tiempo real, conectada a Firestore para gestionar los mensajes de forma eficiente y segura, con funciones mejoradas mediante inteligencia artificial.</p>
-             <div class="iconosproyectos">
-              <img class="tag imagen" src="assets/icon/angular.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/typescript.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/ionic.svg"  alt="">
-            </div>
-            <div class="visitarproyecto">
-                 <a href="https://charming-lolly-1f705c.netlify.app/login" class="botonproyecto" target="_blank">Visitar Proyecto</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-
-    <div class=" proyectoscont row g-10">
-      <div class="col-md-5" data-aos="fade-right">
-        <div class="card h-100 ">
-          <img src="assets/prettylamb.webp" class="card-img-top" alt="Proyecto 1" />
-          <div class="card-body">
-            <h1> <span class="nombrepr">PRETTYLAMB</span></h1>
-            <p class="card-text">Pretty Lamb Site es una propuesta conceptual para una cafetería boutique que combina un ambiente cálido con un estilo moderno. El diseño pretende ofrecer una experiencia visual agradable y sofisticada, ideal para un negocio que desea destacar no solo por la calidad de sus bebidas, sino también por una identidad estética que enamore a sus visitantes.</p>
+        </article>
+        <article class="proj" data-aos="fade-up">
+          <a href="https://drox-z.github.io/PrettyLamb/" target="_blank" rel="noopener" class="shot">
+            <img src="assets/prettylamb.webp" alt="Inicio del sitio de PrettyLamb" />
+          </a>
+          <div>
+            <p class="meta">Concepto de diseño</p>
+            <h3>PrettyLamb</h3>
+            <p>
+              Propuesta de sitio para una cafetería boutique: ambiente cálido, estilo moderno y una identidad visual que
+              destaque tanto como sus bebidas.
+            </p>
             <div class="iconosproyectos">
-              <img class="tag imagen" src="assets/icon/angular.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/typescript.svg"  alt="">
-              <img class="tag imagen" src="assets/icon/bootstrap.svg"  alt="">
+              <img src="assets/icon/angular.svg" alt="Angular" title="Angular" />
+              <img src="assets/icon/typescript.svg" alt="TypeScript" title="TypeScript" />
+              <img src="assets/icon/bootstrap.svg" alt="Bootstrap" title="Bootstrap" />
             </div>
-             <div class="visitarproyecto">
-                 <a href="https://drox-z.github.io/PrettyLamb/" class="botonproyecto" target="_blank">Visitar Proyecto</a>
-            </div>
+            <a href="https://drox-z.github.io/PrettyLamb/" target="_blank" rel="noopener" class="link">Ver sitio</a>
           </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-  
+        </article>
+      </section>
 
       <section id="contacto">
-
-
-        <div class="formulario-container">
-           <h1 class="text-center mb-5 title" data-aos="fade-up">Contactame</h1>
-          
-          <form action="https://formsubmit.co/imdany1997@gmail.com?captcha=false" method="POST" class="formulario" data-aos="zoom-in" data-aos-duration="800">
-  
-            <input type="text" name="nombre" placeholder="Tu nombre" required 
-                   data-aos="fade-up" data-aos-delay="100">
-            
-            <input type="email" name="email" placeholder="Tu correo electrónico" required 
-                   data-aos="fade-up" data-aos-delay="200">
-            
-            <textarea name="mensaje" placeholder="Escribe tu mensaje aquí..." required 
-                      data-aos="fade-up" data-aos-delay="300"></textarea>
-            <input type="text" name="_honey" style="display:none">
-          
-            <div class="redes" data-aos="fade-up" data-aos-delay="400">
-              <a href="https://api.whatsapp.com/send?phone=16614943185" target="_blank">
-                <i class="fab fa-whatsapp"></i>
-              </a>
-              <a href="mailto:imdany1997@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-              
-            </div>
-            <div  data-aos="fade-up" data-aos-delay="500">
-              <button class="botoncontacto" type="submit">
-              Enviar mensaje
-            </button>
-            
-            </div>
-          
-            
-          
-          </form>
-        </div>
-        
-
+        <h2 class="title">Contáctame</h2>
+        <form action="https://formsubmit.co/imdany1997@gmail.com?captcha=false" method="POST" class="formulario" data-aos="fade-up">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" name="nombre" autocomplete="name" required />
+          <label for="email">Correo</label>
+          <input id="email" type="email" name="email" autocomplete="email" required />
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" required></textarea>
+          <input type="text" name="_honey" style="display: none" tabindex="-1" autocomplete="off" />
+          <button class="btn" type="submit">Enviar mensaje</button>
+        </form>
       </section>
+    </main>
 
-   
+    <footer>
+      <span>© 2026 Daniel Pérez</span>
+      <div class="soc">
+        <a href="https://github.com/danypzz" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://api.whatsapp.com/send?phone=16614943185" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:imdany1997@gmail.com">imdany1997@gmail.com</a>
+      </div>
+    </footer>
 
- 
-
-   
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-    
-    <!-- AOS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-      AOS.init();
-      let lastScrollTop = 0;
-  const header = document.getElementById("header");
-
-  window.addEventListener("scroll", () => {
-    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
-
-    if (currentScroll > lastScrollTop) {
-      header.classList.add("hide");
-    } else {
-      header.classList.remove("hide");
-    }
-
-
-    if (currentScroll > 20) {
-    header.classList.add("shadow");
-  } else {
-    header.classList.remove("shadow");
-  }
-
-    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
-  });
-
-       var typedtitulo = new Typed("#typedtitulo", {
-      strings: ["sitio ",
-  "aplicacion"],
-      typeSpeed: 60,
-      backSpeed: 60,
-      backDelay: 1500,
-      showCursor: false,
-      cursorChar: "",
-      
-
-      loop: true
-    });
-
-
-
-    function toggleMenu() {
-    const nav = document.getElementById('nav-menu');
-    nav.classList.toggle('show');
-    
-  }
-
-  document.addEventListener('click', function(event) {
-    const menu = document.getElementById('nav-menu');
-    const hamburger = document.querySelector('.hamburger');
-    const menuContainer = document.getElementById('menu-container');
-
-    if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
-      menu.classList.remove('show'); 
-    }
-  });
-
-  const menuLinks = document.querySelectorAll('#nav-menu a');
-  menuLinks.forEach(link => {
-    link.addEventListener('click', function() {
-      const menu = document.getElementById('nav-menu');
-      menu.classList.remove('show'); 
-    });
-  });
-
-
-
-    tsParticles.load("tsparticles", {
-    fpsLimit: 60,
-    background: {
-      color: "#000000"
-    },
-    fullScreen: {
-      enable: false
-    },
-    particles: {
-      number: {
-        value: 50,
-        density: {
-          enable: true,
-          area: 900
-        }
-      },
-      color: {
-        value: "#ffffff"
-      },
-      links: {
-        enable: true,
-        distance: 120,
-        opacity: 0.15,
-        width: 0.7
-      },
-      move: {
-        enable: true,
-        speed: 0.75,
-        direction: "none",
-        outModes: {
-          default: "bounce"
-        }
-      },
-      size: {
-        value: 2
-      },
-      opacity: {
-        value: 0.5
-      }
-    },
-    interactivity: {
-      events: {
-        onHover: {
-          enable: true,
-          mode: "grab"
-        },
-        resize: true
-      },
-      modes: {
-        grab: {
-          distance: 200,
-          links: {
-            opacity: 0.3
-          }
-        }
-      }
-    }
-  });
-    </script>
-   
+    <script src="script.js"></script>
   </body>
 </html>
